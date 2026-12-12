@@ -6,7 +6,7 @@ Aqui partilho os projetos que vou desenvolvendo durante a minha formação, com 
 
 ## Tecnologias que estou a aprender e a usar
 
-- C# e Windows Forms
+- C#
 - HTML, CSS e JavaScript
 - XML
 - Git e GitHub
